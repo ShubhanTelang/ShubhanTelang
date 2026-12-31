@@ -46,7 +46,7 @@ This intersection inspired **SHADAJ**, a project built around a fundamental ques
 |:---|:---|
 | **[SHADAJ](https://github.com/ShubhanTelang/SHADAJ)** <br> ![Music AI](https://img.shields.io/badge/Music_AI-956438?style=flat-square) | Raga-aware generation of Hindustani classical instrumental alaaps using stochastic musical grammar, phrase modelling, ornamentation and audio synthesis. |
 | **[BioVision](https://github.com/ShubhanTelang/BioVision-drowsiness-monitor)** <br> ![Computer Vision](https://img.shields.io/badge/Computer_Vision-28658A?style=flat-square) | Eye-state classification using CLAHE, HOG feature extraction and SVM, with MATLAB-to-Python model implementation and verification. |
-| **[GeoSAT Vision](https://github.com/ShubhanTelang/GeoSAT-Vision-Satellite-Image-Processing.git)** <br> ![Image Processing](https://img.shields.io/badge/Image_Processing-28658A?style=flat-square) | Satellite image processing and Earth observation platform incorporating image analysis and GeoAction-based spatial prioritisation. |
+| **[GeoSAT Vision](https://github.com/ShubhanTelang/GeoSAT-Vision-Satellite-Image-Processing)** <br> ![Image Processing](https://img.shields.io/badge/Image_Processing-28658A?style=flat-square) | Satellite image processing and Earth observation platform incorporating image analysis and GeoAction-based spatial prioritisation. |
 | **[Avani](https://github.com/Shreeyacodes/AVANI)** <br> ![Deep Learning](https://img.shields.io/badge/Deep_Learning-6B568E?style=flat-square) | AI-assisted diagnostic research prototype exploring ResNet architectures for image-based anomaly and disease detection. |
 | **[Liveliness-AI](https://github.com/Soumitra-04/Liveliness-AI)** <br> ![Collaborative Project](https://img.shields.io/badge/Collaborative_Project-64748B?style=flat-square) | Collaborative AI project with my contributions focused on audio detection and its integration into the application. |
 
@@ -54,17 +54,17 @@ This intersection inspired **SHADAJ**, a project built around a fundamental ques
 
 | Project | Overview |
 |:---|:---|
-| **[Vedic Mathematics ALU](https://github.com/ShubhanTelang/Vedic-ALU-FPGA.git)** <br> ![FPGA](https://img.shields.io/badge/FPGA_Design-1E3A5F?style=flat-square) | Design and comparative FPGA implementation of conventional and Vedic Mathematics-based ALUs. Achieved a **26.9% reduction in estimated critical-path delay** in the 16-bit implementation, with a modest increase in LUT utilisation. |
-| **[Krama Path ECC (KPECC)](https://github.com/ShubhanTelang/KPECC-FPGA.git)** <br> ![Error Correction](https://img.shields.io/badge/Error_Correction-1E3A5F?style=flat-square) | Krama-inspired memory error correction architecture using overlapping bit relationships, evaluated through Verilog implementation, fault injection and FPGA synthesis on Artix-7. |
+| **[Vedic Mathematics ALU](https://github.com/ShubhanTelang/Vedic-ALU-FPGA)** <br> ![FPGA](https://img.shields.io/badge/FPGA_Design-1E3A5F?style=flat-square) | Design and comparative FPGA implementation of conventional and Vedic Mathematics-based ALUs. Achieved a **26.9% reduction in estimated critical-path delay** in the 16-bit implementation, with a modest increase in LUT utilisation. |
+| **[Krama Path ECC (KPECC)](https://github.com/ShubhanTelang/KPECC-FPGA)** <br> ![Error Correction](https://img.shields.io/badge/Error_Correction-1E3A5F?style=flat-square) | Krama-inspired memory error correction architecture using overlapping bit relationships, evaluated through Verilog implementation, fault injection and FPGA synthesis on Artix-7. |
 
 ### Software Development & Digital Transformation
 
 | Project | Overview |
 |:---|:---|
 | **[V-FutureTech Labs](https://vlab.vit.edu.in/)** <br> ![Live Project](https://img.shields.io/badge/College_Hosted-287D78?style=flat-square) | Interactive virtual laboratory platform enabling students to explore artificial intelligence, deep learning and soft computing through browser-based experiments. Hosted on the official domain of Vidyalankar Institute of Technology. |
-| **[SecureRedact Next](https://github.com/ShubhanTelang/SecureRedact-Next.git)** <br> ![Privacy Technology](https://img.shields.io/badge/Privacy_Technology-287D78?style=flat-square) | Browser-based document privacy platform featuring OCR-assisted PDF redaction, residual information verification and reversible identifier masking for AI-assisted workflows. |
-| **[V-Demo](https://github.com/ShubhanTelang/V-Demo.git)** <br> ![Web Application](https://img.shields.io/badge/Web_Application-287D78?style=flat-square) | Multi-institution teaching demonstration and feedback platform featuring QR-based reviewer access, AI-assisted résumé extraction, student–faculty statistical comparisons and automated PDF reporting. |
-| **[Student Performance College Portal](https://github.com/ShubhanTelang/Student-Performance-College-Portal.git)** <br> ![Data Analytics](https://img.shields.io/badge/Data_Analytics-28658A?style=flat-square) | Student performance prediction and academic risk classification using machine learning, Spark MLlib and interactive data visualisation. |
+| **[SecureRedact Next](https://github.com/ShubhanTelang/SecureRedact-Next)** <br> ![Privacy Technology](https://img.shields.io/badge/Privacy_Technology-287D78?style=flat-square) | Browser-based document privacy platform featuring OCR-assisted PDF redaction, residual information verification and reversible identifier masking for AI-assisted workflows. |
+| **[V-Demo](https://github.com/ShubhanTelang/V-Demo)** <br> ![Web Application](https://img.shields.io/badge/Web_Application-287D78?style=flat-square) | Multi-institution teaching demonstration and feedback platform featuring QR-based reviewer access, AI-assisted résumé extraction, student–faculty statistical comparisons and automated PDF reporting. |
+| **[Student Performance College Portal](https://github.com/ShubhanTelang/Student-Performance-College-Portal)** <br> ![Data Analytics](https://img.shields.io/badge/Data_Analytics-28658A?style=flat-square) | Student performance prediction and academic risk classification using machine learning, Spark MLlib and interactive data visualisation. |
 
 <div align="center">
 
